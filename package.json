@@ -13,12 +13,12 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@playwright/test": "^1.64.1",
-    "@types/node": "^26.6.6",
-    "allure-commandline": "^2.46.1",
-    "allure-playwright": "^3.14.0",
-    "oxfmt": "^0.76.0",
-    "oxlint": "^1.91.0"
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.7",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.15.0",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0"
   },
   "dependencies": {
     "npm-check-updates": "^23.1.1"
